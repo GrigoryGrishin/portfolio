@@ -1,0 +1,311 @@
+html {
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  color: #1a1a1a;
+  background: #f4f4f4;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+.hero {
+  border-radius: 0 0 48px 48px;
+  padding: 100px 0 90px;
+}
+
+.avatar,
+.review-avatar {
+  border-radius: 50%;
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 36px;
+}
+
+.hero-title {
+  font-family: Manrope, sans-serif;
+  font-size: 55px;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  font-weight: 400;
+  max-width: 1000px;
+  margin-bottom: 36px;
+}
+
+.social-link {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.gallery-img,
+.project-img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.gallery-img {
+  aspect-ratio: 4 / 3;
+}
+
+.project-img {
+  aspect-ratio: 4 / 3;
+}
+
+.projects,
+.reviews {
+  padding: 100px 0 110px;
+}
+
+.section-head {
+  max-width: 660px;
+  margin-bottom: 48px;
+}
+
+.section-title,
+.graduation-title,
+.cta-title {
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  font-weight: 400;
+}
+
+.section-title {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #6b6b6b;
+  margin-bottom: 0;
+}
+
+.project-title {
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  margin: 24px 0 10px;
+}
+
+.project-text {
+  font-size: 17px;
+  color: #6b6b6b;
+  max-width: 520px;
+  margin-bottom: 0;
+}
+
+.graduation {
+  background: #2b2b2b;
+  color: #fff;
+}
+
+.graduation-text {
+  padding: 100px 60px 100px 250px;
+}
+
+.graduation-title {
+  font-size: 50px;
+  margin-bottom: 24px;
+  max-width: 420px;
+  font-family: Manrope, sans-serif;
+  font-weight: 300;
+}
+
+.graduation-desc {
+  font-size: 18px;
+  color: #d6d6d6;
+  max-width: 420px;
+  margin-bottom: 0;
+}
+
+.graduation-img {
+  width: 100%;
+  height: 100%;
+  min-height: 660px;
+  object-fit: cover;
+}
+
+.review-card {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 34px;
+}
+
+.review-avatar {
+  width: 84px;
+  height: 84px;
+  margin-bottom: 24px;
+}
+
+.review-name {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.review-role {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.review-text {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 0;
+}
+
+.cta {
+  background: #3a3a3a;
+  color: #fff;
+  padding: 100px 0;
+}
+
+.cta-title {
+  font-size: 56px;
+  margin-bottom: 18px;
+}
+
+.cta-text {
+  font-size: 20px;
+  color: #ddd;
+  margin-bottom: 28px;
+}
+
+@media (max-width: 991px) {
+  .hero-title {
+    font-size: 46px;
+  }
+
+  .section-title,
+  .cta-title {
+    font-size: 44px;
+  }
+
+  .graduation-title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 767px) {
+  #reviewsCarousel {
+    padding-bottom: 44px;
+  }
+
+  #reviewsCarousel .carousel-control-prev,
+  #reviewsCarousel .carousel-control-next {
+    top: auto;
+    bottom: 0;
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero {
+    border-radius: 0 0 32px 32px;
+    padding: 48px 0 56px;
+  }
+
+  .avatar {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 28px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+    margin-bottom: 28px;
+  }
+
+  .social-link {
+    width: 40px;
+    height: 40px;
+  }
+
+  .gallery-img {
+    border-radius: 8px;
+  }
+
+  .projects,
+  .reviews {
+    padding: 70px 0 80px;
+  }
+
+  .section-title,
+  .cta-title {
+    font-size: 34px;
+  }
+
+  .section-subtitle {
+    font-size: 16px;
+  }
+
+  .project-title {
+    font-size: 24px;
+  }
+
+  .project-text {
+    font-size: 16px;
+  }
+
+  .graduation-text {
+    padding: 56px 24px;
+  }
+
+  .graduation-title {
+    font-size: 34px;
+  }
+
+  .graduation-desc {
+    font-size: 16px;
+  }
+
+  .graduation-img {
+    height: 300px;
+    min-height: 300px;
+  }
+
+  .review-card {
+    padding: 24px;
+  }
+
+  .review-name {
+    font-size: 24px;
+  }
+
+  .review-text {
+    font-size: 16px;
+  }
+
+  .cta {
+    padding: 70px 0;
+  }
+
+  .cta-text {
+    font-size: 17px;
+  }
+}

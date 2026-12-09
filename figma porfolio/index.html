@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Моё портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#about">Гришин Григорий</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#projects">Проекты</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Отзывы</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Обо мне</a></li>
+          <li class="nav-item mt-3 mt-lg-0"><a class="btn btn-light border px-4 py-2" href="#contact">Связаться</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero bg-white" id="about">
+    <div class="container">
+      <img src="img/avatar.jpg" alt="Мое фото" class="avatar">
+
+      <h1 class="hero-title">Меня зовут Григорий, я учусь на программиста. Здесь мои учебные работы - вёрстка и макеты
+        мобильных приложений.</h1>
+
+      <div class="d-flex gap-2 mb-5">
+        <a href="https://t.me/@derwy_def" class="btn btn-light border rounded-circle social-link" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram">
+          <i class="bi bi-telegram" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/GrigoryGrishin" class="btn btn-light border rounded-circle social-link" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <i class="bi bi-github" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div id="galleryCarousel" class="carousel slide">
+        <div class="carousel-inner">
+          <div class="carousel-item">
+            <div class="row g-3">
+              <div class="col-4">
+                <img src="img/hero-1.jpg" class="gallery-img" alt="Макет приложения на сером фоне">
+              </div>
+              <div class="col-4">
+                <img src="img/hero-2.jpg" class="gallery-img" alt="Оранжевый макет мобильного приложения">
+              </div>
+              <div class="col-4">
+                <img src="img/hero-3.jpg" class="gallery-img" alt="Жёлтый макет приложения на бетонных блоках">
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item active">
+            <div class="row g-3">
+              <div class="col-4">
+                <img src="img/project-1.jpg" class="gallery-img" alt="">
+              </div>
+              <div class="col-4">
+                <img src="img/project-2.jpg" class="gallery-img" alt="">
+              </div>
+              <div class="col-4">
+                <img src="img/project-3.jpg" class="gallery-img" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Назад</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Вперёд</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Избранные проекты</h2>
+        <p class="section-subtitle">Несколько работ, которые делал на парах и дома: вёрстка экранов и макеты мобильных
+          приложений.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <article>
+            <img src="img/project-1.jpg" alt="МАвкет фитнес приложения" class="project-img">
+            <h3 class="project-title">Редизайн приложения</h3>
+            <p class="project-text">Вёрстка экранов по готовому макету: карточки и экран со статистикой. Подгонял
+              размеры под телефон, чтобы ничего не съезжало</p>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article>
+            <img src="img/project-2.jpg" alt="Макет приложения для обедов" class="project-img">
+            <h3 class="project-title">Приложение для совместных обедов</h3>
+            <p class="project-text">Учебный проект: экран с меню и корзиной. Верстал по макету, добавил адаптив - на
+              узком экране карточки перестраиваются в одну колонку</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="graduation" id="graduation">
+    <div class="row g-0">
+      <div class="col-lg-6 d-flex align-items-center">
+        <div class="graduation-text">
+          <h2 class="graduation-title">Курсовой проект</h2>
+          <p class="graduation-desc">Приложение для учёбы: задания и совместная работа студентов. Делал экраны и
+            вёрстку, собирал всё в один макет.</p>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="img/project-3.jpg" alt="Макет" class="gallery-img">
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Отзывы преподавателей</h2>
+        <p class="reviews-subtitle">Мнения преподавателей и наставников, которые помогали мне расти в программирование
+        </p>
+      </div>
+
+      <div id="reviewsCarousel" class="carousel slide carousel-dark">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <article class="review-card">
+              <img src="img/review-1.jpg" alt="Виктор Андреевич Соколов" class="review-avatar">
+              <h3 class="review-name">Глушков Владимир Алексеевич</h3>
+              <p class="review-role">Преподаватель информатики</p>
+              <p class="review-text">«Вёрстку сдаёт аккуратно. Обормот ещё тот, иногда торопится и забывает про отступы
+                и запятые, но замечания исправляет сразу».</p>
+            </article>
+          </div>
+          <div class="carousel-item">
+            <article class="review-card">
+              <img src="img/review-2.jpg" alt="Ольга Николаевна Белова" class="review-avatar">
+              <h3 class="review-name">Сергиенко Сергей Евгеньевич</h3>
+              <p class="review-role">Преподаватель алгоритмизации и программирования</p>
+              <p class="review-text">«Хорошо разбирается в сетках и адаптиве. На занятиях задаёт вопросы по делу, а не
+                просто повторяет за методичкой».</p>
+            </article>
+          </div>
+          <div class="carousel-item">
+            <article class="review-card">
+              <img src="img/review-3.jpg" alt="Артём Дмитриевич Лебедев" class="review-avatar">
+              <h3 class="review-name">Левитин Радий Валерьевич </h3>
+              <p class="review-role">Преподаватель операционных систем и сред</p>
+              <p class="review-text">«К срокам относится ответственно, курсовой собрал сам. Если что-то не получается —
+                приходит и спрашивает, а не бросает».</p>
+            </article>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Назад</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Вперёд</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container">
+      <h2 classs="cta-title">Связаться со мной.</h2>
+      <p class="cta-text">Можно написать, если есть вопросы по моим работам или по моей вёрстке.</p>
+      <a href="https://t.me/@derwy_def" class="btn btn-dark px-4 py-2" target="_blank" rel="noopener">Написать в
+        Telegram</a>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="d-flex flex-colum flex-md-row align-items-start align-md-cenetr justify-content-between gap-3">
+        <a href="#about" class="text-white fw-semibold text-decoration-none">Григорий</a>
+
+        <ul class="d-flex flex-wrap gap-3 list-unstyled m-0 p-0">
+          <li><a href="#projects" class="text-white-50 text-decoration-none">Проекты</a></li>
+          <li><a href="#reviews" class="text-white-50 text-decoration-none">Отзывы</a></li>
+          <li><a href="#about" class="text-white-50 text-decoration-none">Обо мне</a></li>
+        </ul>
+
+        <div class="d-flex gap-2">
+          <a href="https://t.me/@derwy_def" class="btn btn-outline-light rounded-circle social-link" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram">
+            <i class="bi bi-telegram" aria-hidden="true"></i>
+          </a>
+          <a href="https://github.com/GrigoryGrishin" class="btn btn-outline-light rounded-circle social-link" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+            <i class="bi bi-github" aria-hidden="true" rel="noopener" aria-label="GitHUb" title="GitHub"></i>
+          </a>
+            <i clas="bi bi-telegram" aria-hidden="true"></i>
+          
+        </div>
+      </div>
+
+      <hr class="border-secondary my-4">
+      <p class="text-center small text-white-50 mb-0">2026 Григорий</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
